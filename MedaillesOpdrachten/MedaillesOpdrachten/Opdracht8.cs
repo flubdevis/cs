@@ -15,10 +15,12 @@ namespace MedaillesOpdrachten
             Character player2 = new Character("Player2", 7, 4);
             Character player3 = new Character("Player3", 3, 6);
 
-            List<Character> characters = new List<Character>();
-            characters.Add(player1);
-            characters.Add(player2);
-            characters.Add(player3);
+            List<Character> characters = new List<Character>
+            {
+                player1,
+                player2,
+                player3
+            };
 
             for (int i = 0; i < characters.Capacity-1; i++)
             {
