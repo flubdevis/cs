@@ -3,20 +3,16 @@
   "WorkspaceRootPath": "C:\\school\\c#\\MedaillesOpdrachten\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8B2861D2-7FC6-47E5-8FE3-25E27FA3DCA9}|MedaillesOpdrachten\\MedaillesOpdrachten.csproj|c:\\school\\c#\\medaillesopdrachten\\medaillesopdrachten\\opdracht7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8B2861D2-7FC6-47E5-8FE3-25E27FA3DCA9}|MedaillesOpdrachten\\MedaillesOpdrachten.csproj|solutionrelative:medaillesopdrachten\\opdracht7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8B2861D2-7FC6-47E5-8FE3-25E27FA3DCA9}|MedaillesOpdrachten\\MedaillesOpdrachten.csproj|c:\\school\\c#\\medaillesopdrachten\\medaillesopdrachten\\opdracht8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B2861D2-7FC6-47E5-8FE3-25E27FA3DCA9}|MedaillesOpdrachten\\MedaillesOpdrachten.csproj|solutionrelative:medaillesopdrachten\\opdracht8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8B2861D2-7FC6-47E5-8FE3-25E27FA3DCA9}|MedaillesOpdrachten\\MedaillesOpdrachten.csproj|C:\\school\\c#\\MedaillesOpdrachten\\medaillesopdrachten\\opdracht6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8B2861D2-7FC6-47E5-8FE3-25E27FA3DCA9}|MedaillesOpdrachten\\MedaillesOpdrachten.csproj|solutionrelative:medaillesopdrachten\\opdracht6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8B2861D2-7FC6-47E5-8FE3-25E27FA3DCA9}|MedaillesOpdrachten\\MedaillesOpdrachten.csproj|C:\\school\\c#\\MedaillesOpdrachten\\medaillesopdrachten\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8B2861D2-7FC6-47E5-8FE3-25E27FA3DCA9}|MedaillesOpdrachten\\MedaillesOpdrachten.csproj|c:\\school\\c#\\medaillesopdrachten\\medaillesopdrachten\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8B2861D2-7FC6-47E5-8FE3-25E27FA3DCA9}|MedaillesOpdrachten\\MedaillesOpdrachten.csproj|solutionrelative:medaillesopdrachten\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8B2861D2-7FC6-47E5-8FE3-25E27FA3DCA9}|MedaillesOpdrachten\\MedaillesOpdrachten.csproj|C:\\school\\c#\\MedaillesOpdrachten\\medaillesopdrachten\\opdracht2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8B2861D2-7FC6-47E5-8FE3-25E27FA3DCA9}|MedaillesOpdrachten\\MedaillesOpdrachten.csproj|solutionrelative:medaillesopdrachten\\opdracht2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8B2861D2-7FC6-47E5-8FE3-25E27FA3DCA9}|MedaillesOpdrachten\\MedaillesOpdrachten.csproj|C:\\school\\c#\\MedaillesOpdrachten\\medaillesopdrachten\\opdracht7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B2861D2-7FC6-47E5-8FE3-25E27FA3DCA9}|MedaillesOpdrachten\\MedaillesOpdrachten.csproj|solutionrelative:medaillesopdrachten\\opdracht7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,58 +22,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\school\\c#\\MedaillesOpdrachten\\MedaillesOpdrachten\\Program.cs",
+              "RelativeDocumentMoniker": "MedaillesOpdrachten\\Program.cs",
+              "ToolTip": "C:\\school\\c#\\MedaillesOpdrachten\\MedaillesOpdrachten\\Program.cs",
+              "RelativeToolTip": "MedaillesOpdrachten\\Program.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAQwEUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:10:21.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Opdracht7.cs",
               "DocumentMoniker": "C:\\school\\c#\\MedaillesOpdrachten\\MedaillesOpdrachten\\Opdracht7.cs",
               "RelativeDocumentMoniker": "MedaillesOpdrachten\\Opdracht7.cs",
               "ToolTip": "C:\\school\\c#\\MedaillesOpdrachten\\MedaillesOpdrachten\\Opdracht7.cs",
               "RelativeToolTip": "MedaillesOpdrachten\\Opdracht7.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAA8wEoAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEkAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-19T09:58:57.47Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\school\\c#\\MedaillesOpdrachten\\MedaillesOpdrachten\\Program.cs",
-              "RelativeDocumentMoniker": "MedaillesOpdrachten\\Program.cs",
-              "ToolTip": "C:\\school\\c#\\MedaillesOpdrachten\\MedaillesOpdrachten\\Program.cs",
-              "RelativeToolTip": "MedaillesOpdrachten\\Program.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAQwEAAAAAbAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Opdracht8.cs",
+              "DocumentMoniker": "C:\\school\\c#\\MedaillesOpdrachten\\MedaillesOpdrachten\\Opdracht8.cs",
+              "RelativeDocumentMoniker": "MedaillesOpdrachten\\Opdracht8.cs",
+              "ToolTip": "C:\\school\\c#\\MedaillesOpdrachten\\MedaillesOpdrachten\\Opdracht8.cs",
+              "RelativeToolTip": "MedaillesOpdrachten\\Opdracht8.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA3wBYAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-11T11:44:31.394Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Opdracht2.cs",
-              "DocumentMoniker": "C:\\school\\c#\\MedaillesOpdrachten\\MedaillesOpdrachten\\Opdracht2.cs",
-              "RelativeDocumentMoniker": "MedaillesOpdrachten\\Opdracht2.cs",
-              "ToolTip": "C:\\school\\c#\\MedaillesOpdrachten\\MedaillesOpdrachten\\Opdracht2.cs",
-              "RelativeToolTip": "MedaillesOpdrachten\\Opdracht2.cs",
-              "ViewState": "AgIAAFsBAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T09:44:19.574Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Opdracht6.cs",
-              "DocumentMoniker": "C:\\school\\c#\\MedaillesOpdrachten\\MedaillesOpdrachten\\Opdracht6.cs",
-              "RelativeDocumentMoniker": "MedaillesOpdrachten\\Opdracht6.cs",
-              "ToolTip": "C:\\school\\c#\\MedaillesOpdrachten\\MedaillesOpdrachten\\Opdracht6.cs",
-              "RelativeToolTip": "MedaillesOpdrachten\\Opdracht6.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T09:32:39.983Z",
+              "WhenOpened": "2026-11-30T09:33:58.281Z",
               "EditorCaption": ""
             }
           ]
