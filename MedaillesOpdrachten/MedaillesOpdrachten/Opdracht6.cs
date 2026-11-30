@@ -21,7 +21,8 @@ namespace MedaillesOpdrachten
 
             if (Int32.TryParse(highestinput, out highest))
             {
-                RandomGen();
+                getal = RandomGen();
+                Guess();
             }
             else
             {
@@ -33,11 +34,11 @@ namespace MedaillesOpdrachten
 
         }
 
-        public void RandomGen()
+        public int RandomGen()
         {
             Random rnd = new Random();
-            getal = rnd.Next(0, highest);
-            Guess();
+            return rnd.Next(0, highest);
+           
         }
 
         public void Guess()

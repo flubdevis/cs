@@ -11,11 +11,11 @@ namespace MedaillesOpdrachten
     {
         public void Start()
         {
-            Character player1 = new Character("Player1", 5, 5);
-            Character player2 = new Character("Player2", 7, 4);
-            Character player3 = new Character("Player3", 3, 6);
+            Weapon player1 = new Weapon("Player1", 5, 5);
+            Weapon player2 = new Weapon("Player2", 7, 4);
+            Weapon player3 = new Weapon("Player3", 3, 6);
 
-            List<Character> characters = new List<Character>
+            List<Weapon> characters = new List<Weapon>
             {
                 player1,
                 player2,
@@ -28,14 +28,14 @@ namespace MedaillesOpdrachten
             }
         }
        
-        public class Character
+        public class Weapon
         {
             string Name;
             int Level;
             int Lives;
 
 
-            public Character(string name, int level, int lives)
+            public Weapon(string name, int level, int lives)
             {   
                 Name = name;
                 Level = level;

@@ -69,7 +69,7 @@ namespace MedaillesOpdrachten
                     }
                     percentage[i] = (double)count[i] / repeat * 100;
                     Console.WriteLine((i + 1) + " komt " + count[i] +
-      " keer voor (" + percentage[i] + "%)");
+                    " keer voor (" + percentage[i] + "%)");
                 }
                 Console.WriteLine("\nJe meest gegooide getal is " + MostThrown + " (" + highest + " keer!)\n");
             }
