@@ -19,8 +19,8 @@ namespace MedaillesOpdrachten
                 "6 - Opdracht 6\n" +
                 "7 - Opdracht 7\n"+
                 "8 - Opdracht 8\n"+
-                "9 - Opdracht 9\n");
-                //"10 - Opdracht 10\n" +
+                "9 - Opdracht 9\n"+
+                "10 - Opdracht 10\n");
                 //"11 - Opdracht 11\n");
             string opdracht = Console.ReadLine();
 
@@ -73,11 +73,11 @@ namespace MedaillesOpdrachten
                     Console.Clear();
                     opdracht9.Start();
                     break;
-                /* case "10":
+                case "10":
                     Opdracht10 opdracht10 = new Opdracht10();
                     Console.Clear();
                     opdracht10.Start();
-                    break;*/
+                    break;
                 /* case "11":
                     Opdracht11 opdracht11 = new Opdracht11();
                     Console.Clear();
